@@ -1,0 +1,9 @@
+@import "tailwindcss";
+html{
+    background: #000;
+    color: #fff;
+}
+
+@theme {
+  --font-google: "Google Sans", sans-serif; 
+}
